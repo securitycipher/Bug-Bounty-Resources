@@ -32,6 +32,7 @@ https://securitycipher.com/docs/search-engines-for-hackers/
 | Dehashed|	View leaked credentials	|https://www.dehashed.com/
 |0DAY.today?|	Find 0day exploits 	|https://0day.today/|
 |SecurityTrails|	Extensive DNS data	|https://securitytrails.com/|
+|NetAPI|	Domain lookup, reverse IP and daily lists of newly registered and deleted domains	|https://netapi.com/|
 |PolySwarm|	Scan files and URLs for threats	|https://polyswarm.io/|
 |Criminal IP|	Search for the information connected to the public internet	|https://www.criminalip.io/|
 |PublicWWW|	Marketing and affiliate marketing research	|https://publicwww.com/|
